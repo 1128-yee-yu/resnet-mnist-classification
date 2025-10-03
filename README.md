@@ -31,8 +31,8 @@ pip install -r requirements.txt
 1. Clone the repository:
 
    ```
- git clone https://github.com/1128-yee-yu/resnet-mnist-classification.git
-cd resnet-mnist-classification
+   git clone https://github.com/1128-yee-yu/resnet-mnist-classification.git
+   cd resnet-mnist-classification
    ```
 
 2. Run the main script to start training the model:
